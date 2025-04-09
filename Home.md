@@ -5,9 +5,9 @@ linux: `source venv/bin/activate`
 `pip install -r requirements.txt`
 
 
-##logging setup
+## logging setup
 
-###In function
+### In function
 `# Set logger
 logger = logging.getLogger(__name__)
 if logger.hasHandlers():
@@ -16,7 +16,7 @@ logger.setLevel(logging.DEBUG)`
 
 Put logging-dependent packages AFTER you set up main script's logging 
 
-###In main script
+### In main script
 `# Set up logging
 logging.basicConfig(
         level=logging.DEBUG,
