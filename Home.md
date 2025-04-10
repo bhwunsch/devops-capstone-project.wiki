@@ -1,12 +1,16 @@
 ## create virtual environment - ven
 `python -m venv venv`
+
 windows: `.\venv\Scripts\Activate`
+
 linux: `source venv/bin/activate`
+
 `pip install -r requirements.txt`
 
 ### Create 32-bit python virtual environment
 
 Using 32-bit python 3.12 as example
+
 `py -3.12-32 -m venv venv32`
 
 
@@ -15,22 +19,29 @@ Using 32-bit python 3.12 as example
 download the python version executable from python repository online - run executable and install version.  Make sure its set to path
 
 To check which versions you have
+
 `py -0`
 
 To use a version you use the prefix command
+
 `py -VERSION {stuff you want to do}`
 
 Example: To use 32-bit python version 3.12 to install pyinstaller
+
 `py -3.12-32 -m pip install pyinstaller`
 
 ## logging setup
 
 ### In function
-`# Set logger
-logger = logging.getLogger(__name__)
-if logger.hasHandlers():
-    logger.handlers.clear()  # Clears any existing handlers
-logger.setLevel(logging.DEBUG)`
+`# Set logger`
+
+`logger = logging.getLogger(__name__)`
+
+`if logger.hasHandlers():`
+
+    `logger.handlers.clear()  # Clears any existing handlers`
+
+`logger.setLevel(logging.DEBUG)`
 
 Put logging-dependent packages AFTER you set up main script's logging 
 
